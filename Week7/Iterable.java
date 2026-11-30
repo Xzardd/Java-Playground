@@ -18,7 +18,14 @@ public class Iterable {
         Iterator<Integer> it = list.iterator();
 
         while (it.hasNext()) {
+            // int value = it.next();
+            // if(value == 30){
+            // list.remove(value);
+
+            // }
+            // System.out.println(value);  Concureent modification error
             System.out.println(it.next());
+
             
         }
 
