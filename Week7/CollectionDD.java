@@ -1,60 +1,29 @@
 package Week7;
-
 import java.util.*;
-
 public class CollectionDD {
-
     public static void main(String[] args) {
 
-        // ArrayList<Integer> c = new ArrayList<>();
+        Collection<Integer> c = new LinkedList<>();
 
-        // c.add(10);
-        // c.add(20);
-        // c.add(30);
-        // c.add(40);
-        // c.add(50);
+        c.add(10);
+        c.add(20);
+        c.add(30);
 
-        // System.out.println(c);
+        // System.out.println(c.size());
 
-        // c.set(2, 35);
-        // c.remove(Integer.valueOf(50));
-        // System.out.println(c);
+        // System.out.println(c.isEmpty());
 
+        // System.out.println(c.contains(20));
 
-        ArrayList<Integer> traverse = new ArrayList<>();
+        // boolean b = c.add(40);
+        // System.out.println(b);
 
-        traverse.add(10);
-        traverse.add(20);
-        traverse.add(30);
-        traverse.add(40);
-        traverse.add(50);
+        // System.out.println(c.remove(20));
 
-        // for(int i = 0; i<traverse.size(); i++){
-        //     System.out.println(traverse.get(i));
-        // }
-
-        // for(int n : traverse){     enhanced for loop
-        //     System.out.println(n);
-        // }
-
-        Iterator<Integer> it = traverse.iterator();  //using iterator
-
-        while(it.hasNext()){
-           
-            int n = it.next();
+        c.addAll(List.of(1,2,3,4,5));
+        System.out.println(c);
 
 
-            if(n == 30 ){
-                it.remove();
-                
-            }
-            System.out.println(n);
-            System.out.println(traverse);
-        }
-        
-        
-
-        
         
     }
     
