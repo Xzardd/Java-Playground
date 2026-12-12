@@ -3,7 +3,7 @@ package Week7;
 import java.util.*;
 
 
-public class SetDD {
+public class SetandMap {
 
     public static void main(String[] args) {
         
