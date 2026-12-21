@@ -9,6 +9,7 @@ public class Maps {
         Map<Integer, String> map = new HashMap<>();
 
         map.put(101, "Rehu");
+        map.put(102, "zerox");
 
         
 
