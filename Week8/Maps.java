@@ -37,6 +37,14 @@ public class Maps {
         System.out.println(map.putIfAbsent(103, "Farhan")); //If not present teh put if not stay on hold
 
 
+        //hashTable - legacy code
+        //identity hash map - specific use case in graph algorithms
+
+        //concurrent hashmap - very fast and mostly used in thread safe environment
+
+        
+
+
 
 
 
