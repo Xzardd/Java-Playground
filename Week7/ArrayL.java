@@ -49,7 +49,7 @@ public class ArrayL {
                 
             }
             System.out.println(n);
-            System.out.println(traverse);
+            // System.out.println(traverse);
         }
         
         
