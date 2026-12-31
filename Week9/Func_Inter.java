@@ -1,5 +1,6 @@
 package Week9;
 
+import java.util.*;
 import java.util.function.*;
 
 public class Func_Inter {
@@ -15,9 +16,9 @@ public class Func_Inter {
     public static void main(String[] args) {
 
         // Function<T,R> uses apply method
-        // Function<Integer, Integer> square = x -> x * x;
+         Function<Integer, Integer> square = x -> x * x;
 
-        // System.out.println(square.apply(5));
+         System.out.println(square.apply(5));
 
         // Consumer<X> -> void it only consumes works on accept
 
@@ -33,9 +34,18 @@ public class Func_Inter {
 
         //Predicate true or false T -> boolean uses test
 
-        Predicate<Integer> checker = (x) -> (x%2 == 0);
+        // Predicate<Integer> checker = (x) -> (x%2 == 0);
 
-        System.out.println(checker.test(8));
+        // System.out.println(checker.test(8));
+
+        //Method Reference
+
+        List<Integer> list = new ArrayList<>(List.of(1,2,3,4,5,6,7,8));
+
+        // list.forEach(x -> System.out.println(x));
+
+        list.forEach(System.out::println);
+        
 
     }
 
